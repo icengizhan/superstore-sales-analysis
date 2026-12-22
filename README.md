@@ -41,3 +41,19 @@ Projenin amacı, verileri düzenleyerek anlamlı iş içgörüleri elde etmek ve
 ## Sonuç
 
 Bu çalışma kapsamında veri hazırlama, analiz, görselleştirme ve raporlama süreçleri uçtan uca uygulanmıştır.
+
+## SQL Analizleri
+
+SQL Server kullanılarak aşağıdaki analizler gerçekleştirilmiştir:
+
+- Kategori bazında satış, kâr ve kâr marjı analizi
+- Bölgelere göre satış ve kârlılık analizi
+- Alt kategorilere göre kâr ve zarar analizi
+- İndirim oranlarına göre kârlılık analizi
+
+## SQL Kullanılan Araçlar
+
+- Microsoft SQL Server
+- SQL Server Management Studio (SSMS)
+- GROUP BY, SUM, AVG, COUNT, CASE, ORDER BY
+- TRY_CONVERT ve ROUND
