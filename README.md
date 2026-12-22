@@ -61,6 +61,10 @@ Projenin amacı, ham verileri düzenleyerek anlamlı iş içgörüleri elde etme
 - Consumer segmenti en yüksek satış ve toplam kâr değerine sahiptir.
 - Home Office segmenti %14,03 ile en yüksek kâr marjına sahiptir.
 
+## Power BI Raporu
+
+![Power BI Dashboard](superstore-dashboard.png)
+
 ## Proje Dosyaları
 
 - `Superstore_Satis_Analizi.pbix`: Power BI rapor dosyası
